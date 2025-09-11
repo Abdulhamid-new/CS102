@@ -1,0 +1,79 @@
+#include <iostream>
+using namespace std;
+//Project 1
+/*int main() {
+    int intNumber = 21;
+    float floatNumber = 3.14;
+    double doubleNumber = 45.1234;
+    bool boolNumber = true;
+    char charName = 'A';
+    cout <<"Value of Integer is "<<intNumber<<". Size is "<<sizeof(intNumber)<<endl;
+    cout <<"Value of Float is "<< floatNumber<<". Size is "<<sizeof(floatNumber)<<endl;
+    cout <<"Value of Double is "<< doubleNumber<<". Size is "<<sizeof(doubleNumber)<<endl;
+    cout <<"Value of Bool is "<< boolNumber<<". Size is "<<sizeof(boolNumber)<<endl;
+    cout <<"Value of Char is "<< charName<<". Size is "<<sizeof(charName)<<endl;
+
+    return 0;
+}*/
+//Problem 2
+/*int main() {
+    cout<<" Abdulhamid Muxtorjonov\n 250277\n Doot doot\n The Flash"<<endl;
+}*/
+//Problem 3
+/*int main() {
+    cout<<"\”I’m standing\” on the edge of some crazy cliff.\nWhat I have to do, I have to catch everybody\\\nif they start to go over the cliff—I mean\\\n\\if they’re running and they don’t look\nwhere they’re going I have to come out\nfrom somewhere and       catch them."<<endl;
+}*/
+//Problem 4
+/*int main() {
+    int a = 189;
+    char b = 'B';
+    float floatNumber = a/3;
+    int intNumber = int(b);
+    float floatNumber2 = (a+b)/5;
+    char charNumber = 'b+(a/10 - 1)';
+    cout << floatNumber <<" "<< intNumber <<" "<< floatNumber2 <<"  "<<charNumber<<endl;
+}*/
+//Problem 5
+/*int main() {
+    int a = 12;
+    int b = 38;
+    cout << "Sum=" << a+b <<"\nProduct="<< a*b <<endl;
+}*/
+//Problem 6
+/*int main() {
+    int a,b;
+    cin>>a>>b;
+    cout<<"Sum:"<<a<<"+"<<b<<"="<<a+b<<endl;
+}*/
+//Problem 7
+/*int main() {
+    int x,y;
+    cin>>x>>y;
+    int t = (3*(x*x+3))/(y/4+3);
+    cout<<"t="<<t<<endl;
+}*/
+//Problem 8
+/*int main() {
+    int d;
+    cin>>d;
+    int A=3.14*d*d;
+    cout<<"Area:"<<A<<endl;
+}*/
+//Problem 9
+/*int main() {
+    int u, v, t;
+    cin >> u >> v >> t;
+    int a = (v-u)/t;
+    cout << a << endl;
+}*/
+//Problem 10
+/*int main() {
+    float distance, fuelEfficiency, price;
+    cout<<"Enter the distance: ";
+    cin>>distance;
+    cout<<"Enter the fuel efficiency: ";
+    cin>>fuelEfficiency;
+    cout<<"Enter the price: ";
+    cin>>price;
+    cout<<"The cost of driving is "<<(distance/fuelEfficiency)*price<<endl;
+}*/
