@@ -1,0 +1,281 @@
+#include <cmath>
+#include <iostream>
+using namespace std;
+//Problem 12
+/*int main() {
+    int side1, side2, side3;
+    cin >> side1 >> side2 >> side3;
+    if (side1 + side2 + side3 == 180) {
+        cout << "The triangle is valid." << endl;
+    }
+    else {
+        cout << "The triangle is not valid." << endl;
+    }
+}*/
+//Problem 13
+/*int main() {
+    float a, b, c;
+    cin >> a >> b >> c;
+    const float root = (b*b) - (4*a*c);
+    if (root < 0) {
+        cout << "No solution" << endl;
+    }
+    else if (root == 0) {
+        cout << "one solution" << endl;
+        cout << "x=" << (-b + sqrt(root))/(2*a) << endl;
+    }
+    const float x1 = (-b + sqrt(root))/(2*a);
+    const float x2 = (-b - sqrt(root))/(2*a);
+    cout << "x1=" << x1 << endl << "x2=" << x2 << endl;
+}*/
+//Problem 14
+/*int main() {
+    char character;
+    cin >> character;
+    if (character >= 'a' && character <= 'z') {
+        cout << "lowercase alphabet"<<endl;
+    }
+    else if (character >= 'A' && character <= 'Z') {
+        cout << "uppercase alphabet"<<endl;
+    }
+    else {
+        cout << "It's not an alphabet"<<endl;
+    }
+}*/
+//Problem 15
+/*int main() {
+    float weight1, weight2;
+    float cost1, cost2;
+    cout << "Please enter weight and price for package 1: " << endl;
+    cin >> weight1 >> cost1;
+    cout << "Please enter weight and price for package 2: " << endl;
+    cin >> weight2 >> cost2;
+    if (cost1/weight1 > cost2/weight2) {
+        cout << "Package 2 has a better price." << endl;
+    }
+    else {
+        cout << "Package 1 has a better price." << endl;
+    }
+}*/
+//Problem 16
+/*int main() {
+    int number;
+    cout << "Enter a three-digit number: ";
+    cin >> number;
+    if (number%10 == number/100) {
+        cout << number << " is a palindrome" << endl;
+    }
+}*/
+//Problem 17
+/*int main() {
+    char lang;
+    cin >> lang;
+    switch (lang) {
+        case 'u':
+            cout << "Assalomu alaykum!"<<endl;
+            break;
+        case 'e':
+            cout << "Hello!"<<endl;
+            break;
+        case 'r':
+            cout << "Здратствуйте!"<<endl;
+            break;
+        case 'g':
+            cout << "Hallo"<< endl;
+            break;
+        default:
+            cout << "I don't know this language:(" << endl;
+    }
+}*/
+//Problem 18
+/*int main() {
+    double x, y;
+    cin >> x >> y;
+    double distance = sqrt((x*x) + (y*y));
+    if (distance < 10) {
+        cout << "Point (" << x << "," << y << "is in circle" << endl;
+    }
+    else {
+        cout << "Point (" << x << "," << y << "is not in circle" << endl;
+    }
+}*/
+//Problem NO NUMBER
+/*int main() {
+    float gpa;
+    cout<<"Enter GPA: ";
+    cin >> gpa;
+    switch (int value = gpa*10) {
+        case 40 ... 45:
+            cout << "You got 80% scholarship" << endl;
+            break;
+        case 35 ... 39:
+            cout << "You got 60% scholarship" << endl;
+            break;
+        case 30 ... 34:
+            cout << "You got 50% scholarship" << endl;
+            break;
+        default:
+            cout << "no scholarship" << endl;
+    }
+}*/
+//Problem 19
+/*int main() {
+    int today, future_day;
+    cout << "Please enter today's day: ";
+    cin >> today;
+    string day1;
+    switch (today) {
+        case 0:
+            day1 = "Sunday";
+            break;
+            case 1:
+            day1 = "Monday";
+            break;
+            case 2:
+            day1 = "Tuesday";
+            break;
+            case 3:
+            day1 = "Wednesday";
+            break;
+            case 4:
+            day1 = "Thursday";
+            break;
+            case 5:
+            day1 = "Friday";
+            break;
+            case 6:
+            day1 = "Saturday";
+            break;
+            default:
+            day1 = "Invalid day";
+    }
+    cout << "Enter the number of days elapsed since today: ";
+    cin >> future_day;
+    switch (int day = today + future_day % 7) {
+        case 0:
+            cout << "Today is "<< day1 << " and the future day is Sunday";
+            break;
+            case 1:
+            cout << "Today is "<< day1 << " and the future day is Monday";
+            break;
+            case 2:
+            cout << "Today is "<< day1 << " and the future day is Tuesday";
+            break;
+            case 3:
+            cout << "Today is "<< day1 << " and the future day is Wednesday";
+            break;
+            case 4:
+            cout << "Today is "<< day1 << " and the future day is Thursday";
+            break;
+            case 5:
+            cout << "Today is "<< day1 << " and the future day is Friday";
+            break;
+            case 6:
+            cout << "Today is "<< day1 << " and the future day is Saturday";
+            break;
+            default:
+            cout << "Today is "<< day1 << " and the future day is Invalid";
+    }
+}*/
+//Problem 20
+//if/else
+/*int main() {
+    double weight;
+    cin >> weight;
+    if (weight <= 0) {
+        cout << "Invalid input" << endl;
+    }
+    else if (0 < weight && weight <= 1) {
+        cout << "The cost is 3500 sums"<< endl;
+        return 0;
+    }
+    else if (weight > 1 && weight <= 3) {
+        cout << "The cost is 5500 sums"<< endl;
+        return 0;
+    }
+    else if (weight > 3 && weight <= 10) {
+        cout << "The cost is 8500 sums"<< endl;
+        return 0;
+    }
+    else if (weight > 10 && weight <= 20) {
+        cout << "The cost is 10500 sums"<< endl;
+        return 0;
+    }
+    else {
+        cout << "The package cannot be shipped" << endl;
+    }
+}*/
+//switch
+/*int main() {
+    double weight;
+    cin >> weight;
+    int weight1 = weight*100;
+    if (weight1 > 0) {
+        cout << "Invalid input" << endl;
+    }
+    switch (weight1) {
+        case 0:
+            cout << "Invalid input";
+            break;
+            case 1 ... 100:
+            cout << "The cost is 3500 sums";
+            break;
+            case 101 ... 300:
+            cout << "The cost is 5500 sums";
+            break;
+            case 301 ... 1000:
+            cout << "The cost is 8500 sums";
+            break;
+            case 1001 ... 2000:
+            cout << "The cost is 10500 sums";
+            break;
+            default:
+            cout << "The package cannot be shipped";
+    }
+}*/
+//Problem 21
+/*int main() {
+    int month;
+    cin>>month;
+    switch (month) {
+        case 1:
+            cout<<"There is Motherland Defenders' day in Kanuary 14";
+            break;
+            case 2:
+            cout<<"In february, April, June, July, August, and November, there are no holidays. There are Ramadan Hayit and Kurban Hayit but their dates change \n";
+            break;
+            case 3:
+            cout<<"There are Women's Day in March 8 and Nawruz in March 21";
+            break;
+            case 4:
+            cout<<"In February, April, June, July, August, and November, there are no holidays. There are Ramadan Hayit and Kurban Hayit but their dates change \n";
+            break;
+            case 5:
+            cout<<"There is Rememberance day in May 9";
+            break;
+            case 6:
+            cout<<"In February, April, June, July, August, and November, there are no holidays. There are Ramadan Hayit and Kurban Hayit but their dates change \n";
+            break;
+            case 7:
+            cout<<"In February, April, June, July, August, and November, there are no holidays. There are Ramadan Hayit and Kurban Hayit but their dates change \n";
+            break;
+            case 8:
+            cout<<"In February, April, June, July, August, and November, there are no holidays. There are Ramadan Hayit and Kurban Hayit but their dates change \n";
+            break;
+            case 9:
+            cout<<"There is Independance day in September 1";
+            break;
+            case 10:
+            cout<<"There is Teachers' day in October 1";
+            break;
+            case 11:
+            cout<<"In February, April, June, July, August, and November, there are no holidays. There are Ramadan Hayit and Kurban Hayit but their dates change \n";
+            break;
+            case 12:
+            cout<<"There are  Constitution day in December 8 and New Year in December 31";
+            break;
+            default:
+            cout<<"Invalid input";
+    }
+    return 0;
+}*/
