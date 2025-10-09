@@ -1,0 +1,108 @@
+#include <iostream>
+using namespace std;
+
+//Problem 5
+/*double balance = 500;
+void deposit(double amount) {
+    balance += amount;
+    cout << "Deposited $" << amount << endl;
+}
+void withdraw(double amount) {
+    if (amount > balance)
+        cout << "Insufficient funds!" << endl;
+    else {
+        balance -= amount;
+        cout << "Withdrawn $" << amount << endl;
+    }
+}
+void checkBalance() {
+    cout << "Current Balance: $" << balance << endl;
+}
+int main() {
+    int option;
+    double amount;
+    do {
+        cout << "\n1. Deposit\n2. Withdraw\n3. Check Balance\n4. Exit\n";
+        cout << "Choose option: ";
+        cin >> option;
+
+        switch (option) {
+        case 1:
+            cout << "Enter amount to deposit: ";
+            cin >> amount;
+            deposit(amount);
+            break;
+            case 2:
+                cout << "Enter amount to withdraw: ";
+                cin >> amount;
+                withdraw(amount);
+                break;
+            case 3:
+                checkBalance();
+                break;
+            case 4:
+                cout << "Goodbye!\n";
+                break;
+            default:
+                cout << "Invalid option!\n";
+}
+} while (option != 4);
+  return 0;
+}*/
+//Problem 6
+/*int totalPrice(int price, int tickets) {
+    return price * tickets;
+}
+
+int main() {
+    int choice, tickets, price;
+    char ask;
+    do {
+        cout << "\n1. Movie A $8\n2. Movie B $10\n3. Movie C $12\n";
+        cout << "Select movie: ";
+        cin >> choice;
+        cout << "Number of tickets: ";
+        cin >> tickets;
+        switch (choice) {
+        case 1: 
+            price = 8; 
+            break;
+        case 2: 
+            price = 10; 
+            break;
+        case 3: 
+            price = 12; 
+            break;
+        default: 
+            price = 0; 
+            cout << "Invalid choice!\n";
+        }
+        if (price > 0)
+            cout << "Total Cost: $" << totalPrice(price, tickets) << endl;
+        cout << "Book another? (y/n): ";
+        cin >> ask;
+    } while (ask == 'y');
+    return 0;
+}*/
+//Problem 7
+/*int TotalFee(int hours) {
+    if (hours <= 2)
+        return 0;
+    else if (hours <= 5)
+        return (hours - 2) * 2;
+    else
+        return (3 * 2) + (hours - 5) * 5;
+}
+
+int main() {
+    int hours;
+    char ask;
+    do {
+        cout << "Enter hours parked: ";
+        cin >> hours;
+        cout << "Fee: $" << TotalFee(hours) << endl;
+        cout << "Next customer? (y/n): ";
+        cin >> ask;
+    } while (ask == 'y');
+    return 0;
+}*/
